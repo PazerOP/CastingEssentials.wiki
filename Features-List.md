@@ -10,8 +10,7 @@
 * steamtools rich precense (show you are casting/custom messages)
 * loadout icons for future use (could be separate plugin)
 * fov override (so you don't have random fov 70 views for stabby viewscripts or pub players)
-
-- camera smooths between 2 points/players, camera set position for overviews, camera state to go third person mayamode/platformer
+* camera smooths between 2 points/players, camera set position for overviews, camera state to go third person mayamode/platformer
 
 
 ## Features Removed compared to [StatusSpec](https://github.com/fwdcp/StatusSpec)
