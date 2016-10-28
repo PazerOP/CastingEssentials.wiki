@@ -13,7 +13,7 @@
 * camera smooths between 2 points/players, camera set position for overviews, camera state to go third person mayamode/platformer
 
 
-## Features Removed compared to [StatusSpec](https://github.com/fwdcp/StatusSpec)
+## Features Removed Compared to [StatusSpec](https://github.com/fwdcp/StatusSpec)
 * Player model overrides
 * Custom materials
 * Team health comparison
