@@ -1,0 +1,14 @@
+## ConVars
+* `ce_smoothing_enabled`
+* `ce_smoothing_max_angle`
+* `ce_smoothing_max_distance`
+* `ce_smoothing_min_distance`
+* `ce_smoothing_max_speed`
+* `ce_smoothing_duration`
+* `ce_smoothing_ang_bias`
+* `ce_smoothing_pos_bias`
+* `ce_smoothing_check_los`
+* `ce_smoothing_los_buffer`
+* `ce_smoothing_debug_los`
+* `ce_smoothing_debug`
+* `ce_smoothing_avoid_scoped_snipers`
