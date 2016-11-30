@@ -4,13 +4,13 @@ An example of a configuration file:
 
     AutoCameras
     {
-        Camera { name blu_second_choke				pos "576 -1928 405"		ang "5 55" }
-        Camera { name blu_last_pipe					pos "3411 -1054 465" 	ang "0 15" }
-        Camera { name blu_last_spawn				pos "4675 -1049 506"	ang "30 0" }
+        Camera { name blu_second_choke                   pos "576 -1928 405"  ang "5 55" }
+        Camera { name blu_last_pipe                      pos "3411 -1054 465" ang "0 15" }
+        Camera { name blu_last_spawn                     pos "4675 -1049 506" ang "30 0" }
         
-        map_origin "675 -300 0"	// Optional, defaults to "0 0 0"
-        Camera { name blu_lobby						pos "2483 -1597 365"	ang "0 55" }
-        Camera { name red_lobby						mirror blu_lobby }
+        map_origin "675 -300 0"	                         // Optional, defaults to "0 0 0"
+        Camera { name blu_lobby                          pos "2483 -1597 365" ang "0 55" }
+        Camera { name red_lobby                          mirror blu_lobby }
     }
 
 ## ConVars
