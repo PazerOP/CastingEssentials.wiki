@@ -1,6 +1,6 @@
 Provides many advanced automatic camera switching features. Currently only supports declaring named autocameras in a configuration file located in /tf/addons/castingessentials/autocameras/<mapname>.vdf.
 
-An example of a configuration file:
+An example of a configuration file for cp_gullywash_final1:
 
     AutoCameras
     {
