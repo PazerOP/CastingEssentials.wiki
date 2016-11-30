@@ -1,4 +1,4 @@
-## Local Player Module
+# Local Player Module
 
 ## ConVars
 * <a name="ce_localplayer_enabled">`ce_localplayer_enabled`</a>: Enables the local player module.
