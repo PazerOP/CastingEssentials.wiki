@@ -8,3 +8,5 @@
     * If our current position doesn't match any autocamera definintions, try to find the nearest/furthest autocamera that has line of sight (LOS) to our current position.
     * If no autocameras have LOS to our current position, find the nearest/furthest autocamera with our current position in its view frustum.
     * If our position is not in any autocamera's view frustum, find the nearest/furthest autocamera to our current position.
+* <a name="ce_autocamera_reload_config">`ce_autocamera_reload_config`</a>: Reloads the autocamera definitions file (located in /tf/addons/castingessentials/autocameras/<mapname>.vdf)
+* <a name="ce_autocamera_show_cameras">`ce_autocamera_show_cameras`</a>: Draws a debug overlay showing all autocameras on the map. If value is >= 2, draws autocamera frustums as well.
