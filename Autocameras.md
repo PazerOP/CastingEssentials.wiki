@@ -1,0 +1,2 @@
+## ConVars
+* <a name="ce_autocamera_create">`ce_autocamera_create`</a>: Usage: `ce_autocamera_create <name>`. Outputs a camera definition to console that can be copy and pasted into a camera definitions file.
