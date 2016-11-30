@@ -13,3 +13,7 @@ Welcome to the CastingEssentials wiki!
 * [[Local Player|Local Player]]
 * [[Map Configs|Map Configs]]
 * [[Medigun Info|Medigun Info]]
+* [[Player Aliases|Player Aliases]]
+* [[Projectile Outlines|Projectile Outlines]]
+* [[Steam Tools|Steam Tools]]
+* [[Team Names Override|Team Names]]
