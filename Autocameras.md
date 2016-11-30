@@ -1,4 +1,18 @@
+Provides many advanced automatic camera switching features. Currently only supports declaring named autocameras in a configuration file located in /tf/addons/castingessentials/autocameras/<mapname>.vdf.
+
+An example of a configuration file:
+
+
+	Camera { name blu_second_choke				pos "576 -1928 405"		ang "5 55" }
+	Camera { name blu_last_pipe					pos "3411 -1054 465" 	ang "0 15" }
+	Camera { name blu_last_spawn				pos "4675 -1049 506"	ang "30 0" }
+	
+	map_origin "675 -300 0"	// Optional, defaults to "0 0 0"
+	Camera { name blu_lobby						pos "2483 -1597 365"	ang "0 55" }
+	Camera { name red_lobby						mirror blu_lobby }
+
 ## ConVars
+* <a name="ce_autocamera_show_cameras">`ce_autocamera_show_cameras`</a>: Draws a debug overlay showing all autocameras on the map. If value is >= 2, draws autocamera frustums as well.
 
 ## ConCommands
 * <a name="ce_autocamera_create">`ce_autocamera_create`</a>: Usage: `ce_autocamera_create <name>`. Outputs an autocamera definition to console that can be copy and pasted into an autocamera definitions file.
@@ -9,4 +23,3 @@
     * If no autocameras have LOS to our current position, find the nearest/furthest autocamera with our current position in its view frustum.
     * If our position is not in any autocamera's view frustum, find the nearest/furthest autocamera to our current position.
 * <a name="ce_autocamera_reload_config">`ce_autocamera_reload_config`</a>: Reloads the autocamera definitions file (located in /tf/addons/castingessentials/autocameras/<mapname>.vdf)
-* <a name="ce_autocamera_show_cameras">`ce_autocamera_show_cameras`</a>: Draws a debug overlay showing all autocameras on the map. If value is >= 2, draws autocamera frustums as well.
