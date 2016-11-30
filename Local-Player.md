@@ -1,4 +1,10 @@
-# Local Player Module
+When watching an STV or an STV demo, convinces the game that a specified player is the local player. This makes the killfeed highlight kills you participated in.
+
+Without localplayer module:
+![](https://puu.sh/szMt7/49097420bf.png)
+
+With localplayer module:
+![](https://puu.sh/szMt9/92a428dfe7.png)
 
 ## ConVars
 * <a name="ce_localplayer_enabled">`ce_localplayer_enabled`</a>: Enables the local player module.
