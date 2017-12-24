@@ -17,3 +17,4 @@ Welcome to the CastingEssentials wiki!
 * [[Projectile Outlines|Projectile Outlines]]
 * [[Steam Tools|Steam Tools]]
 * [[Team Names Override|Team Names]]
+* [[Graphics Tweaks|Graphics]]
