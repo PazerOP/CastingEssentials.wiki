@@ -1,3 +1,5 @@
+To help explain how the linear/bezier combination curve works, check out https://www.desmos.com/calculator/wwa8063njx.
+
 ## ConVars
 * `ce_smoothing_enabled`: (0) Enables or disables the smoothing system.
 * `ce_smoothing_fov`: (45) Switching to targets outside of this FOV will be disabled. This poorly named value is half of the actual fov, meaning that setting it to 180 will allow smoothing to any targets, and setting it to 90 will allow smoothing to any targets that are to the side or in front of the player.
