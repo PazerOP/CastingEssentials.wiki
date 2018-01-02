@@ -24,7 +24,7 @@ Embedded medigun panels adds extra controls and makes additional data available 
 * <a name="ce_mediguninfo_embedded_vaccinator_text">`ce_mediguninfo_embedded_vaccinator_text`</a>: Text to use for the Vaccinator for the %medigun% dialog variable on playerpanels.
 
 ## SpectatorTournament.res
-In order to use embedded medigun panels, the /tf/resource/ui/spectatortournament.res must be modified to add support.
+In order to use embedded medigun panels, the `playerpanels_kv` section in /tf/resource/ui/spectatortournament.res must be modified to add support.
 
 ### Medigun Icons
 Enabling medigun icons is as simple as adding an `ImagePanel` named `MedigunIconRed` or `MedigunIconBlue`. Only one will ever be visible at a time. **For performance reasons, these names are case sensitive.** The icons are loaded from materials in [/tf/materials/vgui/hud/mediguninfo/](https://github.com/PazerOP/CastingEssentials/tree/master/plugin_folder/materials/vgui/hud/mediguninfo) (included in download).
