@@ -29,6 +29,20 @@ In order to use embedded medigun panels, the /tf/resource/ui/spectatortournament
 ### Medigun Icons
 Enabling medigun icons is as simple as adding an `ImagePanel` named `MedigunIconRed` or `MedigunIconBlue`. Only one will ever be visible at a time. **For performance reasons, these names are case sensitive.** The icons are loaded from materials in [/tf/materials/vgui/hud/mediguninfo/](https://github.com/PazerOP/CastingEssentials/tree/master/plugin_folder/materials/vgui/hud/mediguninfo) (included in download).
 
+```
+MedigunIconRed // or MedigunIconBlue
+{
+    fieldname      ImagePanel
+    ControlName    MedigunIconRed // or MedigunIconBlue
+
+    // "image" "uses vmts in the CE addons folder: /materials/vgui/hud/mediguninfo/"
+    // Customize images for "type_team(_resistance)"
+    // type: dead, medigun, kritzkrieg, quickfix, vaccinator
+    // team: blue, red
+    // resistance: bullet, explosive, fire 
+}
+```
+
 ### Medigun Charge Percentage Text
 Medigun charge percentage text is already supported in the base game. Just add a `CExLabel` and use the dialog variable `chargeamount`:
 ```
