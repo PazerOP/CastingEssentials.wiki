@@ -27,7 +27,7 @@ Embedded medigun panels adds extra controls and makes additional data available 
 In order to use embedded medigun panels, the /tf/resource/ui/spectatortournament.res must be modified to add support.
 
 ### Medigun Icons
-Enabling medigun icons is as simple as adding an `ImagePanel` named `MedigunIconRed` or `MedigunIconBlue`. Only one will ever be visible at a time. **NOTE: For performance reasons, these names are case sensitive.**
+Enabling medigun icons is as simple as adding an `ImagePanel` named `MedigunIconRed` or `MedigunIconBlue`. Only one will ever be visible at a time. **For performance reasons, these names are case sensitive.** 
 
 ### Medigun Charge Percentage Text
 Medigun charge percentage text is already supported in the base game. Just add a `CExLabel` and use the dialog variable `chargeamount`:
@@ -41,12 +41,24 @@ NameDoesntMatter
 ```
 
 ### Medigun Progress Bars
-We can re-use the `chargeamount` dialog variable to power our progress bars.
+We can re-use the `chargeamount` dialog variable to power our progress bars. Bonus feature: you can use the `direction` setting for (Continuous)ProgressBar to change which direction the progress bar runs. Valid values are `north`/`east`/`south`/`west`.
 ```
 NameDoesntMatter
 {	
     ControlName    ContinuousProgressBar
     fieldname      NameDoesntMatter
     variable       chargeamount
+    direction      north
+}
+```
+
+### Medigun Type Labels
+Embedded medigun info makes an additional dialog variable available: `medigun`. This is a string that contains one of the values from the `ce_mediguninfo_embedded_????_text` cvars.
+```
+NameDoesntMatter
+{
+    ControlName CExLabel
+    fieldname   NameDoesntMatter
+    labelText   "%medigun%"
 }
 ```
