@@ -35,7 +35,7 @@ MedigunIconRed // or MedigunIconBlue
     fieldname      ImagePanel
     ControlName    MedigunIconRed // or MedigunIconBlue
 
-    // "image" "uses vmts in the CE addons folder: /materials/vgui/hud/mediguninfo/"
+    // "image" uses vmts in the CE addons folder: /materials/vgui/hud/mediguninfo/
     // Customize images for "type_team(_resistance)"
     // type: dead, medigun, kritzkrieg, quickfix, vaccinator
     // team: blue, red
