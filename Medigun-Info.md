@@ -32,8 +32,8 @@ Enabling medigun icons is as simple as adding an `ImagePanel` named `MedigunIcon
 ```
 MedigunIconRed // or MedigunIconBlue
 {
-    fieldname      ImagePanel
-    ControlName    MedigunIconRed // or MedigunIconBlue
+    ControlName    ImagePanel
+    fieldName      MedigunIconRed // or MedigunIconBlue
 
     // "image" uses vmts in the CE addons folder: /materials/vgui/hud/mediguninfo/
     // Customize images for "type_team(_resistance)"
@@ -49,7 +49,7 @@ Medigun charge percentage text is already supported in the base game. Just add a
 NameDoesntMatter
 {
     ControlName    CExLabel
-    fieldname      NameDoesntMatter
+    fieldName      NameDoesntMatter
     labelText      "%chargeamount%"
 }
 ```
