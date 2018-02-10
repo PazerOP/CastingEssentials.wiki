@@ -34,6 +34,7 @@ MedigunIconRed // or MedigunIconBlue
 {
     ControlName    ImagePanel
     fieldName      MedigunIconRed // or MedigunIconBlue
+    scaleImage     1
 
     // "image" uses vmts in the CE addons folder: /materials/vgui/hud/mediguninfo/
     // Customize images for "type_team(_resistance)"
