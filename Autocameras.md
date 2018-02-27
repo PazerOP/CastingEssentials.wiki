@@ -9,9 +9,32 @@ An example of a configuration file for *cp_gullywash_final1*:
         Camera { name blu_last_spawn                     pos "4675 -1049 506" ang "30 0" }
         
         map_origin "675 -300 0"	                         // Optional, defaults to "0 0 0"
-        Camera { name blu_lobby                          pos "2483 -1597 365" ang "0 55" }
+        Camera { name blu_lobby                          pos "2483 -1597 365" ang "0 55" fov 55 }
         Camera { name red_lobby                          mirror blu_lobby }
     }
+
+### Camera breakdown
+    Camera
+    {
+        name <camera_name>
+        pos <camera_position>
+        ang <camera_angle>
+        fov <camera_fov>
+    }
+or
+
+    Camera
+    {
+        mirror <camera_name>
+    }
+
+If `mirror` is defined, all other values in the camera definition are ignored.
+
+`fov` is optional. If not specified, the fov will be set to either `ce_fovoverride_fixed` or `ce_fovoverride_roaming` depending on the mode of the switch to the autocamera.
+
+### map_origin
+
+`map_origin` is only required if mirrored cameras are in use. Some maps do not have their origin at `0 0 0`, so the offset must be defined manually.
 
 ## ConVars
 * <a name="ce_autocamera_show_cameras">`ce_autocamera_show_cameras`</a>: Draws a debug overlay showing all autocameras on the map. If value is >= 2, draws autocamera frustums as well.
