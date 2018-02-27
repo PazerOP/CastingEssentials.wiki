@@ -8,7 +8,7 @@ An example of a configuration file for *cp_gullywash_final1*:
         Camera { name blu_last_pipe                      pos "3411 -1054 465" ang "0 15" }
         Camera { name blu_last_spawn                     pos "4675 -1049 506" ang "30 0" }
         
-        map_origin "675 -300 0"	                         // Optional, defaults to "0 0 0"
+        map_origin "675 -300 0"                          // Optional, defaults to "0 0 0"
         Camera { name blu_lobby                          pos "2483 -1597 365" ang "0 55" fov 55 }
         Camera { name red_lobby                          mirror blu_lobby }
 
