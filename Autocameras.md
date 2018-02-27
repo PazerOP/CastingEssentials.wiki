@@ -26,6 +26,7 @@ An example of a configuration file for *cp_gullywash_final1*:
                 blu_last_spawn ""
                 blu_second_choke ""
             }
+        }
     }
 
 ### Cameras
