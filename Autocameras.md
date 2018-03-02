@@ -67,6 +67,11 @@ Camera groups are an optional feature used by `ce_autocamera_cycle` and `ce_auto
 
 ## ConVars
 * `ce_autocamera_show_cameras`: Draws a debug overlay showing all autocameras on the map. If value is >= 2, draws autocamera frustums as well.
+* `ce_autocamera_spec_player_fallback`:
+* `ce_autocamera_spec_player_fov`
+* `ce_autocamera_spec_player_dist`
+* `ce_autocamera_spec_player_los`
+* `ce_autocamera_goto_mode`: The spec_mode to use for 
 
 ## ConCommands
 * `ce_autocamera_create`: Usage: `ce_autocamera_create <name>`. Outputs an autocamera definition to console that can be copy and pasted into an autocamera definitions file.
