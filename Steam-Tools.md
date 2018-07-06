@@ -1,8 +1,14 @@
 Changes the text visible to others checking your _View Game Info_ when set. As of r20, also supports Steam's 2018 rich presence/friends/chat update.
 
 ## ConVars
+**If any of these cvars are left empty, CE will not override the game's value for that setting.**
 * `ce_steamtools_rp_legacy`: The rich presence status displayed in the "View Game Info" dialog.
-* `ce_steamtools_rp_state`: The rich presence state reported to steam. See table below for possible values.
+* `ce_steamtools_rp_state`: The rich presence state reported to Steam. See table below for possible values.
+* `ce_steamtools_rp_matchgroup`: The rich presence match group reported to Steam. See table below for possible values.
+* `ce_steamtools_rp_currentmap`: The current map reported to Steam. Since this can be any string, can be used alongside certain rich presence states to insert custom text.
+
+## ConCommands
+* `ce_steamtools_rp_debug`: Prints the current rich presence state to console.
 
 ## 2018 Rich Presence
 ![2018 Rich Presence Example](http://pazer.us/s/80.png)
