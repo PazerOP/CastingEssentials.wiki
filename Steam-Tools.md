@@ -1,4 +1,4 @@
-Changes the text visible to others checking your _View Game Info_ when set. As of r20, also supports Steam's 2018 rich presence/friends/chat update.
+Changes the text visible to others when they do "View Game Info" on you. As of r20, also supports Steam's 2018 rich presence/friends/chat update.
 
 ## ConVars
 **If any of these cvars are left empty, CE will not override the game's value for that setting.**
