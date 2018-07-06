@@ -21,7 +21,7 @@ The 2018 Steam chat beta introduced more visible rich presence, but it is less f
 | PlayingCommunity       | Community - <ce_steamtools_rp_currentmap>                         |
 | LoadingCommunity       | Joining Community Server                                          |
 
-Setting `ce_steamtools_rp_state` to PlayingMatchGroup is the most flexible configuration, and the recommended one. Remember, `ce_steamtools_rp_currentmap` can be set to any custom string, so you could advertise your twitch URL or whatever you want there.
+Setting `ce_steamtools_rp_state` to PlayingMatchGroup is the most flexible configuration, and the recommended one. Remember, `ce_steamtools_rp_currentmap` can be set to any custom string, so you could advertise your twitch URL or whatever you want there. **You must set all convars required by a rich presence template, otherwise Steam will fall back to displaying "username - Playing Team Fortress 2".**
 
 | ce_steamtools_rp_matchgroup | Text          |
 |-----------------------------|---------------|
