@@ -5,7 +5,15 @@ Changes the text visible to others checking your _View Game Info_ when set. As o
 * `ce_steamtools_rp_state`: The rich presence state reported to steam. See table below for possible values.
 
 ## 2018 Rich Presence
-![2018 Rich Presence Example](http://pazer.us/s/7x.png)
+![2018 Rich Presence Example](http://pazer.us/s/80.png)
+
+The example above uses these settings:
+
+| ConVar                        | Value                              |
+|-------------------------------|------------------------------------|
+| `ce_steamtools_rp_state`      | PlayingMatchGroup                  |
+| `ce_steamtools_rp_matchgroup` | Competitive                        |
+| `ce_steamtools_rp_currentmap` | Live on twitch.tv/SomeTwitchStream |
 
 The 2018 Steam chat beta introduced more visible rich presence, but it is less flexible than the legacy game info, which could be any string of reasonable length. Custom strings can still be used via `ce_steamtools_rp_currentmap`, but it must conform to an existing template specified by `ce_steamtools_rp_state`. 
 
