@@ -8,6 +8,7 @@
 
 ## Flags
 Cvar flags can be added or removed with `ce_consoletools_flags_add` or `ce_consoletools_flags_remove` respectively. The flags that can be added or removed are as follows:
+
 | Flag                        | Alias(es)                    | Description                                                                                                 |
 |-----------------------------|------------------------------|-------------------------------------------------------------------------------------------------------------|
 | FCVAR_GAMEDLL               | `game`, `gamedll`            | Cvar/command is defined in the game (server) dll.                                                           |
