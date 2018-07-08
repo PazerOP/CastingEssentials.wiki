@@ -26,5 +26,5 @@ Cvar flags can be added or removed with `ce_consoletools_flags_add` or `ce_conso
 
 ## Examples
 
-Allow changing fps_max without disconnecting: `ce_consoletools_flags_remove fps_max notconnected`
-Allow 
+* Allow changing fps_max without disconnecting: `ce_consoletools_flags_remove fps_max notconnected`
+* Allow turning off ingame GUI without sv_cheats 1 on: `ce_consoletools_flags_remove r_drawvgui FCVAR_CHEAT`
