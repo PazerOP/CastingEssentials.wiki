@@ -1,10 +1,13 @@
 ## ConVars
-* `ce_consoletools_filter_enabled`
-* `ce_consoletools_filter_add`
-* `ce_consoletools_filter_remove`
-* `ce_consoletools_filter_list`
-* `ce_consoletools_flags_add`
-* `ce_consoletools_flags_remove`
+* `ce_consoletools_filter_enabled`: Enables or disables console filtering.
+* `ce_consoletools_filter_add`: Adds a new console filter. Uses [regular expressions](https://regex101.com/).
+  * Usage: `ce_consoletools_filter_add <filter>`.
+* `ce_consoletools_filter_remove`: Removes an existing console filter. Usage: `ce_consoletools_filter_remove <filter>`.
+* `ce_consoletools_filter_list`: Prints out existing console filters.
+* `ce_consoletools_flags_add`: Adds one or more flags to a cvar. See list below for flag names and aliases.
+  * Usage: `ce_consoletools_flags_add <cvar/command> <flag1> [flag2 ...]`
+* `ce_consoletools_flags_remove`: Removes one or more flags from a cvar. See list below for flag names and aliases.
+  * Usage: `ce_consoletools_flags_remove <cvar/command> <flag1> [flag2 ...]`
 
 ## Flags
 Cvar flags can be added or removed with `ce_consoletools_flags_add` or `ce_consoletools_flags_remove` respectively. The flags that can be added or removed are as follows:
