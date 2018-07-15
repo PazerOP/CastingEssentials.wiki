@@ -25,6 +25,8 @@ as well as the "Blue" versions of these inside of the playerpanels. You can omit
 
 Adds support for two ImagePanels named `StatusEffectIconRed` and `StatusEffectIconBlue` to playerpanels. These icons display active statuses for players, in this order of importance: Ubered > Kritzed > Quickfixed > Vaccinated Bullet > Vaccinated Explosive > Vaccinated Fire > Buff Banner > Concheror > Battalion's Backup > Bleeding > Marked for Death.
 
+The vmts for the status effect images are located in `CastingEssentials/materials/castingessentials/statuseffects/`.
+
 ## ConVars
 * `ce_hud_player_status_effects`: Updates the status effect ImagePanel in [playerpanel]->StatusEffectIcon(Red/Blue).
 
