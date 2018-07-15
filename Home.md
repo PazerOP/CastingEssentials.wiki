@@ -10,6 +10,7 @@ Welcome to the CastingEssentials wiki!
 * [[FOV Override|FOV Override]]
 * [[Freeze Info|Freeze Info]]
 * [[Global Killstreaks|Global Killstreaks]]
+* [[HUD Mods]]
 * [[Local Player|Local Player]]
 * [[Map Configs|Map Configs]]
 * [[Medigun Info|Medigun Info]]
