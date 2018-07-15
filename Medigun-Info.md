@@ -56,12 +56,12 @@ NameDoesntMatter
 ```
 
 ### Medigun Progress Bars
-We can re-use the `chargeamount` dialog variable to power our progress bars. Bonus feature: you can use the `direction` setting for (Continuous)ProgressBar to change which direction the progress bar runs. Valid values are `north`/`east`/`south`/`west`.
+We can re-use the `chargeamount` dialog variable to power our progress bars. **If you want the progress bar's visibility to be controlled based on whether the player has a Medigun, you need to name it MedigunChargeRed or MedigunChargeBlue.** Bonus feature: you can use the `direction` setting for (Continuous)ProgressBar to change which direction the progress bar runs. Valid values are `north`/`east`/`south`/`west`.
 ```
-NameDoesntMatter
+MedigunChargeRed // or MedigunChargeBlue
 {	
     ControlName    ContinuousProgressBar
-    fieldname      NameDoesntMatter
+    fieldname      MedigunChargeRed // or MedigunChargeBlue
     variable       chargeamount
     direction      north
 }
