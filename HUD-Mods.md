@@ -9,7 +9,14 @@ This feature is useful if you want to have the colored background area of the pl
 
 # Player Health Progress Bars
 
-This feature means you don't have to fight with the HealthIcon element to get simple progress bars for health and overheal. Enable the cvar, and create ContinuousProgressBar elements named `PlayerHealthRed`, `PlayerHealthBlue`, `PlayerHealthOverhealRed` and `PlayerHealthOverhealBlue` inside of the playerpanels. You can omit elements you don't want.
+This feature means you don't have to fight with the HealthIcon element to get simple progress bars for health and overheal. Enable the cvar, and create ContinuousProgressBar elements named:
+
+* `PlayerHealthRed`
+* `PlayerHealthOverhealRed`
+* `PlayerHealthInverseRed`
+* `PlayerHealthInverseOverhealRed`
+
+as well as the "Blue" versions of these inside of the playerpanels. You can omit elements you don't want. Inverted progress bars are exactly what they sound like, where their value is (100% - <health percentage>). Useful if you want advanced support for partially transparent backgrounds.
 
 ## ConVars
 * `ce_hud_player_health_progressbars`: Enables [playerpanel]->PlayerHealth\[Overheal](Red/Blue) ProgresssBars.
