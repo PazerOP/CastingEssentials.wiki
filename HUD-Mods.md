@@ -32,10 +32,10 @@ The vmts for the status effect images are located in `CastingEssentials/material
 
 # Banner Charge Progress Bars
 
-Works similarly to [[Embedded Medigun Panels|Medigun-Info#embedded-medigun-panels]]. The only "magic" element names are `BannerChargeBlue` and `BannerChargeRed` (ProgressBars that need their visibility controlled based on the player being alive/having a banner). Dialog variables are `banner` for the banner name (if you want a label), and `bannerchargeamount` for the banner charge percentage (looks like "87%", can be used for ProgressBar `variable` or label text).
+Works similarly to [[Embedded Medigun Panels|Medigun-Info#embedded-medigun-panels]]. The only "magic" element names are `WeaponChargeBlue` and `WeaponChargeRed` (ProgressBars that need their visibility controlled based on the player being alive/having a banner). Dialog variables are `weaponchargename` for the banner name (if you want a label), and `weaponchargeamount` for the banner charge percentage (looks like "87%", can be used for ProgressBar `variable` or label text).
 
 ## ConVars
-* `ce_hud_player_banner_status`: Enables showing banner charge status inside playerpanels.
-* `ce_hud_banner_buff_text`: Text to use for the Buff Banner for the %banner% dialog variable on playerpanels.
-* `ce_hud_banner_battalions_text`: Text to use for the Battalion's Backup for the %banner% dialog variable on playerpanels.
-* `ce_hud_banner_concheror_text`: Text to use for the Concheror for the %banner% dialog variable on playerpanels.
+* `ce_hud_chargebars_enabled`: Enables showing banner charge status inside playerpanels.
+* `ce_hud_chargebars_buff_banner_text`: Text to use for the Buff Banner for the %banner% dialog variable on playerpanels.
+* `ce_hud_chargebars_battalions_backup_text`: Text to use for the Battalion's Backup for the %banner% dialog variable on playerpanels.
+* `ce_hud_chargebars_concheror_text`: Text to use for the Concheror for the %banner% dialog variable on playerpanels.
