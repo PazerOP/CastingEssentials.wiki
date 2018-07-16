@@ -13,8 +13,12 @@
     * Team can be either `blu` or `red`.
     * Class can be `scout`, `soldier`/`solly`, `pyro`, `demo`, `heavy`, `engineer`/`engie`, `medic`, `sniper`, or `spy`.
     * Index is the index of the player you want to spectate. If omitted, it will just cycle through all players on that team+class.
-* `ce_cameratools_spec_steamid`
-* `ce_cameratools_show_users`
+* `ce_cameratools_spec_steamid`: Spectates a player by steamed. 
+* `ce_cameratools_spec_index`: Spectates a player based on their position on the hud.
+  * Usage: `ce_cameratools_spec_index <team> <index>`
+    * Team can be either `red` or `blue`.
+    * Index is the zero-based index of the player on the hud.
+* `ce_cameratools_show_users`: Prints all players connected to the server and their steamids, for the purpose of creating aliases for spectating specific players.
 
 # Thirdperson Lock
 
