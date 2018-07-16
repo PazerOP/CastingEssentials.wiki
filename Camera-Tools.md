@@ -4,18 +4,45 @@
 * `ce_cameratools_force_target`
 * `ce_cameratools_force_valid_target`
 * `ce_cameratools_spec_player_alive`
-* `ce_tplock_enable`
-* `ce_tplock_xoffset`
-* `ce_tplock_yoffset`
-* `ce_tplock_zoffset`
-* `ce_tplock_force_pitch`
-* `ce_tplock_force_yaw`
-* `ce_tplock_force_roll`
-* `ce_tplock_dps_pitch`
-* `ce_tplock_dps_yaw`
-* `ce_tplock_dps_roll`
-* `ce_tplock_bone`
 * `ce_cameratools_spec_pos`
 * `ce_cameratools_spec_class`
 * `ce_cameratools_spec_steamid`
 * `ce_cameratools_show_users`
+
+# Thirdperson Lock
+
+Thirdperson lock is a feature that replaces the default, freely orbiting second-person camera with one that uses fixed angles.
+
+## ConVars
+
+* `ce_tplock_enable`: Enables tplock.
+* `ce_tplock_default_pos`: Camera x/y/z offset from ce_tplock_bone when tplock is enabled.
+* `ce_tplock_default_angle`: Camera angle offset (pitch/yaw/roll) from ce_tplock_bone when tplock is enabled.
+* `ce_tplock_default_dps`: Max degrees per second for angle (pitch/yaw/roll). Set to < 0 to uncap.
+* `ce_tplock_taunt_enable`: Forces the camera into thirdperson lock (using `ce_tplock_taunt_` values) when taunting. Does not require `ce_tplock_enable`.
+* `ce_tplock_taunt_pos`: Camera x/y/z offset from `ce_tplock_bone` when taunting with taunt tplock enabled.
+* `ce_tplock_taunt_angle`: Camera angle offset (pitch/yaw/roll) from `ce_tplock_bone` when taunting with taunt tplock enabled.
+* `ce_tplock_taunt_dps`: Max degrees per second for angle (pitch/yaw/roll) when taunting with taunt tplock enabled. Set to < 0 to uncap.
+* `ce_tplock_bone`: Bone to attach camera position to.
+
+### A word on _pos, _angle, and _dps tplock cvars
+The _pos, _angle, and _dps tplock cvars contain x, y, and z (or pitch, yaw, and roll) values all in one string. For example, the default value for `ce_tplock_default_pos` is `18 -80 20`, which means the camera is offset 18 units right, 80 units back, and 20 units up.
+
+The _dps cvars are just three whitespace-separated floats, each one specifying the maximum number of degrees per second the camera can move on that axis. They default to `-1 -1 -1`, meaning that the camera angles are unclamped and free to change angle at any speed.
+
+The _angle cvars are more flexible (and thus more complicated). For each value in the angle cvars (there are 3, pitch/yaw/roll), these are the possible configurations:
+
+| Value                | Description                                                                                          |
+|----------------------|------------------------------------------------------------------------------------------------------|
+| ?                    | Uses the player's view angle, unchanged.                                                             |
+| \<float>             | Adds to the player's view angle.                                                                     |
+| +/-\<float>          | Adds/subtracts from the player's view angle.                                                         |
+| =\<float>            | Assigns the angle to a single, unchanging value that is not based on the player's view angle at all. |
+| *\<float>            | Multiplies the player's view angle by a value.                                                       |
+| *\<float>+/-\<float> | Multiplies the player's view angle by a value, then adds/subtracts a constant from that value.       |
+
+For example, the default value for `ce_tplock_default_angle` is `*0.5 ? =0`. This means:
+
+* Pitch multiplied by 0.5. This limits the actual pitch of the camera between -45 and +45 degrees. This gives a sense of the player looking up or down, without making your viewers want to puke.
+* Yaw passed through unchanged.
+* Roll locked to 0. We don't ever want our camera to roll, that would look weird.
