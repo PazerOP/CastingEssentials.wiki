@@ -1,11 +1,18 @@
 ## ConVars
-* `ce_cameratools_show_mode`
-* `ce_cameratools_autodirector_mode`
-* `ce_cameratools_force_target`
-* `ce_cameratools_force_valid_target`
-* `ce_cameratools_spec_player_alive`
-* `ce_cameratools_spec_pos`
-* `ce_cameratools_spec_class`
+* `ce_cameratools_show_mode`: Displays the current spec_mode in the upper right hand corner of the screen. Mostly useful for debugging, or for learning how spec_mode changes based on various view positions.
+* `ce_cameratools_autodirector_mode`: When letting the autodirector control the camera, forces the camera mode to this spec_mode.
+* `ce_cameratools_force_target`: Forces the camera target to this player index.
+* `ce_cameratools_force_valid_target`: Prevents the camera from spectating invalid targets.
+* `ce_cameratools_spec_player_alive`: Prevents the camera from being able to switch to dead players.
+* `ce_cameratools_spec_pos`: Moves the camera to a given position and angle.
+  * Usage: `ce_cameratools_spec_pos x [y] [z] [pitch] [yaw] [roll] [mode]`.
+    * If any of the parameters are `?` or omitted, they are left untouched.
+    * Mode can be either `fixed` or `free`.
+* `ce_cameratools_spec_class`: Spectates players by class.
+  * Usage: `ce_cameratools_spec_class <team> <class> [index]`
+    * Team can be either `blu` or `red`.
+    * Class can be `scout`, `soldier`/`solly`, `pyro`, `demo`, `heavy`, `engineer`/`engie`, `medic`, `sniper`, or `spy`.
+    * Index is the index of the player you want to spectate. If omitted, it will just cycle through all players on that team+class.
 * `ce_cameratools_spec_steamid`
 * `ce_cameratools_show_users`
 
