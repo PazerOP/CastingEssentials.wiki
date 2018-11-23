@@ -19,7 +19,8 @@ This feature means you don't have to fight with the HealthIcon element to get si
 as well as the "Blue" versions of these inside of the playerpanels. You can omit elements you don't want. Inverted progress bars are exactly what they sound like, where their value is (100% - <health percentage>). Useful if you want advanced support for partially transparent backgrounds.
 
 ## ConVars
-* `ce_hud_player_health_progressbars`: Enables [playerpanel]->PlayerHealth\[Overheal](Red/Blue) ProgresssBars.
+* `ce_hud_player_health_progressbars`: Enables [playerpanel]->PlayerHealth\[Overheal](Red/Blue) ProgressBars.
+* `ce_hud_progressbar_directions`: Enables direction support (_north/east/south/west_) on progress bars.
 
 # Player Status Effects
 
