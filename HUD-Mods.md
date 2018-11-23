@@ -30,6 +30,7 @@ The vmts for the status effect images are located in `CastingEssentials/material
 
 ## ConVars
 * `ce_hud_player_status_effects`: Updates the status effect ImagePanel in [playerpanel]->StatusEffectIcon(Red/Blue).
+* `ce_hud_player_status_effects_debug`: Forced drawing of a status effect icon for all players.
 
 # Banner Charge Progress Bars
 
