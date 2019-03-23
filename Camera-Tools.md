@@ -1,6 +1,7 @@
 ## ConVars
 * `ce_cameratools_show_mode`: Displays the current spec_mode in the upper right hand corner of the screen. Mostly useful for debugging, or for learning how spec_mode changes based on various view positions.
 * `ce_cameratools_autodirector_mode`: When letting the autodirector control the camera, forces the camera mode to this spec_mode.
+* `ce_cameratools_fix_view_heights`: Fixes player view height inconsistency between POV & STV (lines up sniper scope)
 * `ce_cameratools_force_target`: Forces the camera target to this player index.
 * `ce_cameratools_force_valid_target`: Prevents the camera from spectating invalid targets.
 * `ce_cameratools_spec_player_alive`: Prevents the camera from being able to switch to dead players.
